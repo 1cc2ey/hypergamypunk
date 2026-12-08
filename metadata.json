@@ -1,0 +1,6 @@
+{
+  "name": "Sector 09: Hypergamy Breach",
+  "description": "A 3D first-person wave-defense shooter set in a dark cold-steel research facility where autonomous 3D Hypergamy chart monoliths breach containment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
